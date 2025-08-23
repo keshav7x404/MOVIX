@@ -30,18 +30,38 @@ const Footer = () => {
                     esse cillum dolore eu fugiat nulla pariatur.
                 </div>
                 <div className="socialIcons">
-                    <span className="icon">
+                    <a
+                        href="https://www.facebook.com/bhoot.raja.355/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="icon"
+                    >
                         <FaFacebookF />
-                    </span>
-                    <span className="icon">
+                    </a>
+                    <a
+                        href="https://www.instagram.com/traveltales0709/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="icon"
+                    >
                         <FaInstagram />
-                    </span>
-                    <span className="icon">
+                    </a>
+                    <a
+                        href="https://x.com/keshav7x"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="icon"
+                    >
                         <FaTwitter />
-                    </span>
-                    <span className="icon">
+                    </a>
+                    <a
+                        href="https://www.linkedin.com/in/yourprofile/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="icon"
+                    >
                         <FaLinkedin />
-                    </span>
+                    </a>
                 </div>
             </ContentWrapper>
         </footer>
