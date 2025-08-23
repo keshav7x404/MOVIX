@@ -1,14 +1,13 @@
 {
     "name": "movix",
-    "homepage": "https://keshav7x404.github.io/M.O.V.I.X/",
+    "private": true,
     "version": "0.0.0",
     "type": "module",
     "scripts": {
         "dev": "vite",
         "build": "vite build",
         "preview": "vite preview",
-        "predeploy": "npm run build",
-        "deploy": "gh-pages -d dist"
+        
     },
     "dependencies": {
         "@reduxjs/toolkit": "^1.9.1",
